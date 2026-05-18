@@ -1,0 +1,999 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Columbus Investment &amp; Consultant - Tư Vấn Đầu Tư Định Cư Toàn Cầu</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            blue: '#0F2942',     // Xanh Navy hoàng gia - Thể hiện sự uy tín, an toàn
+                            gold: '#C5A880',     // Vàng kim - Thể hiện sự thịnh vượng, đẳng cấp
+                            goldlight: '#F8F5F0',// Màu nền ngọc trai ấm
+                            dark: '#111827',     // Màu xám đen sang trọng
+                            light: '#F9FAFB'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Hiệu ứng chuyển động mượt */
+        .transition-all {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:Inter, system-ui, sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0px}.-bottom-16{bottom:-4rem}.-left-16{left:-4rem}.left-0{left:0px}.right-0{right:0px}.top-0{top:0px}.top-1\/2{top:50%}.top-full{top:100%}.z-0{z-index:0}.z-10{z-index:10}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:0.25rem}.mb-12{margin-bottom:3rem}.mb-16{margin-bottom:4rem}.mb-2{margin-bottom:0.5rem}.mb-3{margin-bottom:0.75rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mt-0\.5{margin-top:0.125rem}.mt-1{margin-top:0.25rem}.mt-2{margin-top:0.5rem}.mt-2\.5{margin-top:0.625rem}.mt-4{margin-top:1rem}.mt-6{margin-top:1.5rem}.mt-8{margin-top:2rem}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-0\.5{height:0.125rem}.h-1\.5{height:0.375rem}.h-10{height:2.5rem}.h-12{height:3rem}.h-16{height:4rem}.h-2{height:0.5rem}.h-20{height:5rem}.h-4{height:1rem}.h-5{height:1.25rem}.h-6{height:1.5rem}.h-64{height:16rem}.h-8{height:2rem}.min-h-\[400px\]{min-height:400px}.w-1\.5{width:0.375rem}.w-10{width:2.5rem}.w-12{width:3rem}.w-16{width:4rem}.w-2{width:0.5rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-6{width:1.5rem}.w-64{width:16rem}.w-8{width:2rem}.w-full{width:100%}.max-w-2xl{max-width:42rem}.max-w-3xl{max-width:48rem}.max-w-4xl{max-width:56rem}.max-w-5xl{max-width:64rem}.max-w-7xl{max-width:80rem}.max-w-lg{max-width:32rem}.max-w-md{max-width:28rem}.max-w-sm{max-width:24rem}.shrink-0{flex-shrink:0}.-translate-y-12{--tw-translate-y:-3rem;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.-translate-y-3{--tw-translate-y:-0.75rem;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.translate-x-3{--tw-translate-x:0.75rem;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.rotate-180{--tw-rotate:180deg;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.scale-95{--tw-scale-x:.95;--tw-scale-y:.95;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.transform{transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@keyframes bounce{0%, 100%{transform:translateY(-25%);animation-timing-function:cubic-bezier(0.8,0,1,1)}50%{transform:none;animation-timing-function:cubic-bezier(0,0,0.2,1)}}.animate-bounce{animation:bounce 1s infinite}@keyframes ping{75%, 100%{transform:scale(2);opacity:0}}.animate-ping{animation:ping 1s cubic-bezier(0, 0, 0.2, 1) infinite}@keyframes pulse{50%{opacity:.5}}.animate-pulse{animation:pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite}.cursor-pointer{cursor:pointer}.list-inside{list-style-position:inside}.list-decimal{list-style-type:decimal}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:0.25rem}.gap-1\.5{gap:0.375rem}.gap-12{gap:3rem}.gap-2{gap:0.5rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-8{gap:2rem}.space-x-3 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(0.75rem * var(--tw-space-x-reverse));margin-left:calc(0.75rem * calc(1 - var(--tw-space-x-reverse)))}.space-x-4 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(1rem * var(--tw-space-x-reverse));margin-left:calc(1rem * calc(1 - var(--tw-space-x-reverse)))}.space-x-8 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(2rem * var(--tw-space-x-reverse));margin-left:calc(2rem * calc(1 - var(--tw-space-x-reverse)))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-2\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.625rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.625rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.overflow-y-auto{overflow-y:auto}.overflow-x-hidden{overflow-x:hidden}.scroll-smooth{scroll-behavior:smooth}.rounded{border-radius:0.25rem}.rounded-2xl{border-radius:1rem}.rounded-3xl{border-radius:1.5rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-brand-blue{--tw-border-opacity:1;border-color:rgb(15 41 66 / var(--tw-border-opacity, 1))}.border-brand-gold{--tw-border-opacity:1;border-color:rgb(197 168 128 / var(--tw-border-opacity, 1))}.border-brand-gold\/10{border-color:rgb(197 168 128 / 0.1)}.border-brand-gold\/20{border-color:rgb(197 168 128 / 0.2)}.border-brand-gold\/30{border-color:rgb(197 168 128 / 0.3)}.border-gray-100{--tw-border-opacity:1;border-color:rgb(243 244 246 / var(--tw-border-opacity, 1))}.border-gray-300{--tw-border-opacity:1;border-color:rgb(209 213 219 / var(--tw-border-opacity, 1))}.border-gray-50{--tw-border-opacity:1;border-color:rgb(249 250 251 / var(--tw-border-opacity, 1))}.border-white\/10{border-color:rgb(255 255 255 / 0.1)}.border-white\/20{border-color:rgb(255 255 255 / 0.2)}.border-white\/5{border-color:rgb(255 255 255 / 0.05)}.bg-blue-500\/20{background-color:rgb(59 130 246 / 0.2)}.bg-brand-blue{--tw-bg-opacity:1;background-color:rgb(15 41 66 / var(--tw-bg-opacity, 1))}.bg-brand-blue\/70{background-color:rgb(15 41 66 / 0.7)}.bg-brand-dark{--tw-bg-opacity:1;background-color:rgb(17 24 39 / var(--tw-bg-opacity, 1))}.bg-brand-gold{--tw-bg-opacity:1;background-color:rgb(197 168 128 / var(--tw-bg-opacity, 1))}.bg-brand-gold\/10{background-color:rgb(197 168 128 / 0.1)}.bg-brand-gold\/15{background-color:rgb(197 168 128 / 0.15)}.bg-brand-gold\/20{background-color:rgb(197 168 128 / 0.2)}.bg-brand-goldlight{--tw-bg-opacity:1;background-color:rgb(248 245 240 / var(--tw-bg-opacity, 1))}.bg-brand-light{--tw-bg-opacity:1;background-color:rgb(249 250 251 / var(--tw-bg-opacity, 1))}.bg-emerald-100{--tw-bg-opacity:1;background-color:rgb(209 250 229 / var(--tw-bg-opacity, 1))}.bg-emerald-400{--tw-bg-opacity:1;background-color:rgb(52 211 153 / var(--tw-bg-opacity, 1))}.bg-emerald-500\/20{background-color:rgb(16 185 129 / 0.2)}.bg-gray-100{--tw-bg-opacity:1;background-color:rgb(243 244 246 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-white\/10{background-color:rgb(255 255 255 / 0.1)}.bg-white\/5{background-color:rgb(255 255 255 / 0.05)}.bg-white\/95{background-color:rgb(255 255 255 / 0.95)}.bg-\[radial-gradient\(circle_at_bottom_left\2c rgba\(197\2c 168\2c 128\2c 0\.2\)\2c transparent\)\]{background-image:radial-gradient(circle at bottom left,rgba(197,168,128,0.2),transparent)}.bg-\[radial-gradient\(circle_at_bottom_right\2c rgba\(197\2c 168\2c 128\2c 0\.1\)\2c transparent\)\]{background-image:radial-gradient(circle at bottom right,rgba(197,168,128,0.1),transparent)}.bg-\[radial-gradient\(circle_at_top_right\2c rgba\(197\2c 168\2c 128\2c 0\.15\)\2c transparent\)\]{background-image:radial-gradient(circle at top right,rgba(197,168,128,0.15),transparent)}.p-2{padding:0.5rem}.p-3{padding:0.75rem}.p-4{padding:1rem}.p-6{padding:1.5rem}.p-8{padding:2rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-16{padding-top:4rem;padding-bottom:4rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-20{padding-top:5rem;padding-bottom:5rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-3\.5{padding-top:0.875rem;padding-bottom:0.875rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.pb-2{padding-bottom:0.5rem}.pb-3{padding-bottom:0.75rem}.pb-4{padding-bottom:1rem}.pb-5{padding-bottom:1.25rem}.pb-8{padding-bottom:2rem}.pt-1{padding-top:0.25rem}.pt-16{padding-top:4rem}.pt-2{padding-top:0.5rem}.pt-4{padding-top:1rem}.pt-6{padding-top:1.5rem}.pt-8{padding-top:2rem}.text-left{text-align:left}.text-center{text-align:center}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-\[9px\]{font-size:9px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.italic{font-style:italic}.leading-none{line-height:1}.leading-relaxed{line-height:1.625}.leading-tight{line-height:1.25}.tracking-\[0\.2em\]{letter-spacing:0.2em}.tracking-tight{letter-spacing:-0.025em}.tracking-wider{letter-spacing:0.05em}.tracking-widest{letter-spacing:0.1em}.text-blue-400{--tw-text-opacity:1;color:rgb(96 165 250 / var(--tw-text-opacity, 1))}.text-brand-blue{--tw-text-opacity:1;color:rgb(15 41 66 / var(--tw-text-opacity, 1))}.text-brand-dark{--tw-text-opacity:1;color:rgb(17 24 39 / var(--tw-text-opacity, 1))}.text-brand-gold{--tw-text-opacity:1;color:rgb(197 168 128 / var(--tw-text-opacity, 1))}.text-brand-gold\/80{color:rgb(197 168 128 / 0.8)}.text-emerald-400{--tw-text-opacity:1;color:rgb(52 211 153 / var(--tw-text-opacity, 1))}.text-emerald-600{--tw-text-opacity:1;color:rgb(5 150 105 / var(--tw-text-opacity, 1))}.text-gray-300{--tw-text-opacity:1;color:rgb(209 213 219 / var(--tw-text-opacity, 1))}.text-gray-400{--tw-text-opacity:1;color:rgb(156 163 175 / var(--tw-text-opacity, 1))}.text-gray-500{--tw-text-opacity:1;color:rgb(107 114 128 / var(--tw-text-opacity, 1))}.text-gray-600{--tw-text-opacity:1;color:rgb(75 85 99 / var(--tw-text-opacity, 1))}.text-gray-700{--tw-text-opacity:1;color:rgb(55 65 81 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-white\/30{color:rgb(255 255 255 / 0.3)}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-inner{--tw-shadow:inset 0 2px 4px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:inset 0 2px 4px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.outline-none{outline:2px solid transparent;outline-offset:2px}.blur-3xl{--tw-blur:blur(64px);filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-blur-md{--tw-backdrop-blur:blur(12px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-300{transition-duration:300ms}.hover\:border-brand-gold\/30:hover{border-color:rgb(197 168 128 / 0.3)}.hover\:bg-brand-blue\/90:hover{background-color:rgb(15 41 66 / 0.9)}.hover\:bg-brand-gold\/90:hover{background-color:rgb(197 168 128 / 0.9)}.hover\:bg-gray-200:hover{--tw-bg-opacity:1;background-color:rgb(229 231 235 / var(--tw-bg-opacity, 1))}.hover\:bg-gray-50:hover{--tw-bg-opacity:1;background-color:rgb(249 250 251 / var(--tw-bg-opacity, 1))}.hover\:bg-white:hover{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.hover\:text-brand-gold:hover{--tw-text-opacity:1;color:rgb(197 168 128 / var(--tw-text-opacity, 1))}.hover\:underline:hover{-webkit-text-decoration-line:underline;text-decoration-line:underline}.hover\:shadow-md:hover{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.hover\:shadow-xl:hover{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.focus\:border-brand-blue:focus{--tw-border-opacity:1;border-color:rgb(15 41 66 / var(--tw-border-opacity, 1))}.focus\:border-transparent:focus{border-color:transparent}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-brand-gold:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(197 168 128 / var(--tw-ring-opacity, 1))}.group:hover .group-hover\:scale-105{--tw-scale-x:1.05;--tw-scale-y:1.05;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.group:hover .group-hover\:bg-brand-blue{--tw-bg-opacity:1;background-color:rgb(15 41 66 / var(--tw-bg-opacity, 1))}.group:hover .group-hover\:text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}@media (min-width: 640px){.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:flex-row{flex-direction:row}.sm\:p-10{padding:2.5rem}.sm\:p-12{padding:3rem}.sm\:p-8{padding:2rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:text-2xl{font-size:1.5rem;line-height:2rem}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}.sm\:text-4xl{font-size:2.25rem;line-height:2.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}}@media (min-width: 768px){.md\:col-span-3{grid-column:span 3 / span 3}.md\:col-span-4{grid-column:span 4 / span 4}.md\:col-span-5{grid-column:span 5 / span 5}.md\:block{display:block}.md\:flex{display:flex}.md\:grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.md\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.md\:flex-row{flex-direction:row}.md\:px-8{padding-left:2rem;padding-right:2rem}.md\:text-5xl{font-size:3rem;line-height:1}.md\:text-sm{font-size:0.875rem;line-height:1.25rem}}@media (min-width: 1024px){.lg\:col-span-5{grid-column:span 5 / span 5}.lg\:col-span-7{grid-column:span 7 / span 7}.lg\:mx-0{margin-left:0px;margin-right:0px}.lg\:block{display:block}.lg\:flex{display:flex}.lg\:hidden{display:none}.lg\:grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}.lg\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.lg\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.lg\:px-8{padding-left:2rem;padding-right:2rem}.lg\:py-24{padding-top:6rem;padding-bottom:6rem}.lg\:text-left{text-align:left}}</style></head>
+<body class="bg-brand-light text-brand-dark antialiased overflow-x-hidden">
+
+    <!-- TOP HEADER -->
+    <div class="bg-brand-blue text-white py-2 px-4 md:px-8 text-sm border-b border-white/10">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-2">
+            <div class="flex items-center space-x-4">
+                <span class="flex items-center gap-1.5 text-xs md:text-sm">
+                    <svg class="w-4 h-4 text-brand-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                    Hotline: <strong class="text-brand-gold hover:underline"><a href="tel:02888897799">094.727.6831</a></strong>
+                </span>
+                <span class="hidden md:flex items-center gap-1.5 text-xs md:text-sm">
+                    <svg class="w-4 h-4 text-brand-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    Giờ làm việc: Thứ 2 - Thứ 6 (08:30 - 17:30)
+                </span>
+            </div>
+            <div class="flex items-center space-x-4 text-xs md:text-sm">
+                <a href="#about" class="hover:text-brand-gold transition-all">Về Columbus</a>
+                <span class="text-white/30">|</span>
+                <a href="#assessment" class="hover:text-brand-gold transition-all">Đánh Giá Hồ Sơ Miễn Phí</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN NAVIGATION -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md shadow-sm transition-all">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex justify-between items-center">
+            <!-- LOGO BRANDING -->
+            <a href="#" class="flex items-center space-x-3 group">
+                <div class="w-10 h-10 bg-brand-blue rounded-lg flex items-center justify-center transition-transform group-hover:scale-105">
+                    <!-- SVG Compass Icon for Columbus -->
+                    <svg class="w-6 h-6 text-brand-gold animate-pulse" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <circle cx="12" cy="12" r="9" stroke-width="2"></circle>
+                        <polygon points="12,4 15,12 12,20 9,12" stroke-width="2" fill="currentColor"></polygon>
+                    </svg>
+                </div>
+                <div class="flex flex-col">
+                    <span class="text-xl font-bold tracking-tight text-brand-blue leading-none">COLUMBUS</span>
+                    <span class="text-[9px] tracking-[0.2em] text-brand-gold font-bold uppercase mt-0.5">Investment &amp; Consultant</span>
+                </div>
+            </a>
+
+            <!-- DESKTOP MENU -->
+            <nav class="hidden lg:flex items-center space-x-8 font-medium text-brand-blue">
+                <a href="#programs" class="hover:text-brand-gold transition-all">Chương Trình Định Cư</a>
+                <a href="#about" class="hover:text-brand-gold transition-all">Tại Sao Chọn Columbus</a>
+                <a href="#process" class="hover:text-brand-gold transition-all">Quy Trình Di Trú</a>
+                <a href="#faq" class="hover:text-brand-gold transition-all">Hỏi Đáp</a>
+            </nav>
+
+            <!-- CALL TO ACTION -->
+            <div class="hidden lg:block">
+                <a href="#assessment" class="bg-brand-blue hover:bg-brand-blue/90 text-white px-6 py-2.5 rounded-full font-semibold text-sm border border-brand-gold shadow-sm hover:shadow-md transition-all flex items-center gap-2">
+                    Nhận tư vấn 1-1
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                </a>
+            </div>
+
+            <!-- MOBILE MENU BUTTON -->
+            <button id="mobileMenuBtn" class="lg:hidden p-2 text-brand-blue focus:outline-none" aria-label="Toggle Menu">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" id="hamburgerIcon">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                </svg>
+            </button>
+        </div>
+
+        <!-- MOBILE MENU OVERLAY -->
+        <div id="mobileMenu" class="hidden lg:hidden bg-brand-blue text-white absolute left-0 right-0 top-full shadow-lg border-t border-white/10 px-6 py-6 transition-all">
+            <nav class="flex flex-col space-y-4 font-medium">
+                <a href="#programs" class="mobile-nav-link hover:text-brand-gold transition-all py-2 border-b border-white/5">Chương Trình Định Cư</a>
+                <a href="#about" class="mobile-nav-link hover:text-brand-gold transition-all py-2 border-b border-white/5">Tại Sao Chọn Columbus</a>
+                <a href="#process" class="mobile-nav-link hover:text-brand-gold transition-all py-2 border-b border-white/5">Quy Trình Di Trú</a>
+                <a href="#faq" class="mobile-nav-link hover:text-brand-gold transition-all py-2 border-b border-white/5">Hỏi Đáp</a>
+                <a href="#assessment" class="mobile-nav-link block text-center bg-brand-gold text-brand-blue py-3 rounded-lg font-bold shadow-md hover:bg-white transition-all mt-4">Đánh Giá Hồ Sơ Ngay</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="relative bg-brand-blue text-white overflow-hidden py-16 lg:py-24">
+        <!-- Background Overlay / Pattern -->
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(197,168,128,0.15),transparent)] pointer-events-none"></div>
+        <div class="absolute -bottom-16 -left-16 w-64 h-64 bg-brand-gold/10 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- HERO LEFT TEXT -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-gold/15 text-brand-gold text-xs font-semibold uppercase tracking-wider">
+                        <span class="w-2 h-2 rounded-full bg-brand-gold animate-ping"></span>
+                        Đơn Vị TƯVẤN DI TRÚ Trú Hàng Đầu
+                    </span>
+                    <h1 class="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight">
+                        Đầu Tư Định Cư Toàn Cầu <br>
+                        <span class="text-brand-gold">Kiến Tạo Tương Lai</span> Vững Chắc
+                    </h1>
+                    <p class="text-gray-300 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0">
+                        Columbus đồng hành cùng gia đình Việt hiện thực hóa giấc mơ tự do dịch chuyển, tối ưu hóa dòng vốn đầu tư và sở hữu thẻ thường trú nhân Mỹ, Canada, Châu Âu nhanh chóng, bảo mật và an toàn pháp lý tuyệt đối.
+                    </p>
+                    
+                    <!-- Stats Badges -->
+                    <div class="grid grid-cols-3 gap-4 pt-4 max-w-lg mx-auto lg:mx-0 text-center">
+                        <div class="p-3 bg-white/5 rounded-xl border border-white/10">
+                            <p class="text-2xl sm:text-3xl font-bold text-brand-gold">15+</p>
+                            <p class="text-xs text-gray-300 mt-1">Năm Kinh Nghiệm</p>
+                        </div>
+                        <div class="p-3 bg-white/5 rounded-xl border border-white/10">
+                            <p class="text-2xl sm:text-3xl font-bold text-brand-gold">99%</p>
+                            <p class="text-xs text-gray-300 mt-1">Tỷ Lệ Thành Công</p>
+                        </div>
+                        <div class="p-3 bg-white/5 rounded-xl border border-white/10">
+                            <p class="text-2xl sm:text-3xl font-bold text-brand-gold">500+</p>
+                            <p class="text-xs text-gray-300 mt-1">Hộ Chiếu &amp; Thẻ Xanh</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- HERO RIGHT CTA FORM -->
+                <div class="lg:col-span-5">
+                    <div class="bg-white text-brand-dark p-6 sm:p-8 rounded-2xl shadow-2xl border border-gray-100 relative">
+                        <div class="absolute top-0 right-0 transform translate-x-3 -translate-y-3 bg-brand-gold text-brand-blue font-bold text-xs py-1 px-3 rounded-full shadow-md uppercase">
+                            Yêu Cầu Nhiều Nhất
+                        </div>
+                        <h3 class="text-xl font-bold text-brand-blue mb-2">Thẩm Định Hồ Sơ Miễn Phí</h3>
+                        <p class="text-sm text-gray-500 mb-6">Điền thông tin khảo sát, <strong class="text-brand-blue font-semibold">Columbus</strong> sẽ liên hệ trong vòng 24 giờ làm việc.</p>
+                        
+                        <form id="heroForm" class="space-y-4" onsubmit="handleFormSubmit(event)">
+                            <div>
+                                <label class="block text-xs font-semibold text-gray-600 uppercase mb-1">Họ và tên quý khách *</label>
+                                <input type="text" required="" placeholder="Ví dụ: Nguyễn Văn A" class="w-full px-4 py-2.5 rounded-lg border border-gray-300 focus:ring-2 focus:ring-brand-gold focus:border-brand-blue outline-none transition-all text-sm">
+                            </div>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-xs font-semibold text-gray-600 uppercase mb-1">Số điện thoại *</label>
+                                    <input type="tel" required="" placeholder="Ví dụ: 0901234567" class="w-full px-4 py-2.5 rounded-lg border border-gray-300 focus:ring-2 focus:ring-brand-gold focus:border-brand-blue outline-none transition-all text-sm">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-semibold text-gray-600 uppercase mb-1">Email liên hệ</label>
+                                    <input type="email" placeholder="khachhang@gmail.com" class="w-full px-4 py-2.5 rounded-lg border border-gray-300 focus:ring-2 focus:ring-brand-gold focus:border-brand-blue outline-none transition-all text-sm">
+                                </div>
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-gray-600 uppercase mb-1">Chương trình quan tâm nhất</label>
+                                <select class="w-full px-4 py-2.5 rounded-lg border border-gray-300 focus:ring-2 focus:ring-brand-gold focus:border-brand-blue outline-none bg-white transition-all text-sm">
+                                    <option value="US-EB5">Định cư Mỹ (Diện đầu tư EB-5)</option>
+                                    <option value="US-EB2-NIW">Định cư Mỹ (Diện EB-2 NIW)</option>
+                                    <option value="EU-Greece">Thị thực Vàng Hy Lạp (Golden Visa)</option>
+                                    <option value="Canada-PNP">Định cư Canada PNP (Tỉnh bang)</option>
+                                    <option value="Other">Các chương trình khác</option>
+                                </select>
+                            </div>
+                            <button type="submit" class="w-full bg-brand-gold hover:bg-brand-gold/90 text-brand-blue font-bold py-3 px-4 rounded-lg shadow-md transition-all flex items-center justify-center gap-2 mt-2">
+                                Gửi Đăng Ký Khảo Sát
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 5l7 7-7 7M5 5l7 7-7 7"></path></svg>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KEY PROGRAMS SECTION (TABBED INTERACTIVE CONTENT) -->
+    <section id="programs" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-sm font-bold text-brand-gold uppercase tracking-widest block mb-2">Chương Trình Trọng Điểm</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-blue">Dự Án Đầu Tư Định Cư Đang Thu Hút Nhất</h2>
+                <p class="text-gray-500 mt-4">Columbus tuyển chọn kỹ lưỡng các chương trình di trú an toàn bậc nhất về cấu trúc vốn, tài sản bảo đảm và triển vọng nhận quyền định cư dài lâu.</p>
+            </div>
+
+            <!-- TABS CONTROLLER -->
+            <div class="flex flex-wrap justify-center gap-2 mb-12">
+                <button onclick="switchTab('usa')" id="tabBtn-usa" class="tab-btn px-6 py-3 rounded-full text-sm font-bold transition-all shadow-sm bg-brand-blue text-white border border-brand-blue">
+                    🇺🇸 Định Cư Mỹ (EB-5)
+                </button>
+                <button onclick="switchTab('eb2niw')" id="tabBtn-eb2niw" class="tab-btn px-6 py-3 rounded-full text-sm font-bold transition-all shadow-sm bg-gray-100 text-gray-600 hover:bg-gray-200">
+                    🇺🇸 Mỹ Diện EB-2 NIW
+                </button>
+                <button onclick="switchTab('greece')" id="tabBtn-greece" class="tab-btn px-6 py-3 rounded-full text-sm font-bold transition-all shadow-sm bg-gray-100 text-gray-600 hover:bg-gray-200">
+                    🇬🇷 Hy Lạp (Golden Visa)
+                </button>
+                <button onclick="switchTab('canada')" id="tabBtn-canada" class="tab-btn px-6 py-3 rounded-full text-sm font-bold transition-all shadow-sm bg-gray-100 text-gray-600 hover:bg-gray-200">
+                    🇨🇦 Canada PNP &amp; Khác
+                </button>
+            </div>
+
+            <!-- TAB CONTENTS -->
+            <div id="tabContainer" class="bg-brand-goldlight rounded-3xl p-6 sm:p-10 border border-brand-gold/20 shadow-inner">
+                
+                <!-- Tab USA EB-5 -->
+                <div id="tab-usa" class="tab-content grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-7 space-y-6">
+                        <div class="flex items-center gap-3">
+                            <span class="text-3xl">🇺🇸</span>
+                            <h3 class="text-2xl font-bold text-brand-blue">Chương Trình Đầu Tư Định Cư Mỹ Diện EB-5</h3>
+                        </div>
+                        <p class="text-gray-600 leading-relaxed">
+                            Chương trình định cư diện EB-5 là con đường trực tiếp nhất để cả gia đình (bao gồm vợ/chồng và con cái độc thân dưới 21 tuổi) nhận Thẻ xanh Mỹ thông qua một khoản đầu tư hợp pháp vào các dự án tạo ra công ăn việc làm cho người Mỹ.
+                        </p>
+                        
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div class="flex items-start gap-2.5">
+                                <svg class="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
+                                <span class="text-sm font-medium text-gray-700">Đầu tư tối thiểu <strong>800,000 USD</strong> (Khu vực TEA)</span>
+                            </div>
+                            <div class="flex items-start gap-2.5">
+                                <svg class="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
+                                <span class="text-sm font-medium text-gray-700">Chứng minh nguồn tiền đầu tư hợp pháp</span>
+                            </div>
+                            <div class="flex items-start gap-2.5">
+                                <svg class="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
+                                <span class="text-sm font-medium text-gray-700">Cam kết tạo ra ít nhất 10 việc làm cho Mỹ</span>
+                            </div>
+                            <div class="flex items-start gap-2.5">
+                                <svg class="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
+                                <span class="text-sm font-medium text-gray-700">Thời gian nhận thẻ xanh nhanh chóng</span>
+                            </div>
+                        </div>
+
+                        <div class="pt-4 flex flex-wrap gap-4">
+                            <a href="#assessment" class="bg-brand-blue hover:bg-brand-blue/90 text-white font-bold px-6 py-3 rounded-xl text-sm transition-all shadow-md">Đăng ký Thẩm Định Nguồn Tiền</a>
+                            <div class="flex items-center gap-2 text-brand-blue font-bold text-sm">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path></svg>
+                                Đảm Bảo An Toàn Vốn 100%
+                            </div>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-5 bg-white p-6 rounded-2xl border border-brand-gold/10 shadow-sm space-y-4">
+                        <div class="border-b pb-3">
+                            <h4 class="font-bold text-brand-blue">Dự án EB-5 Nổi Bật Năm 2026</h4>
+                            <p class="text-xs text-brand-gold font-semibold uppercase mt-0.5">Mức độ ưu tiên phê duyệt cao</p>
+                        </div>
+                        <p class="text-sm text-gray-600">
+                            Columbus liên kết trực tiếp với các Trung tâm Vùng hàng đầu để giới thiệu dự án khu vực nông thôn có lợi thế xét duyệt nhanh, cơ chế hoàn vốn minh bạch bậc nhất hiện nay.
+                        </p>
+                        <div class="space-y-2.5 text-sm">
+                            <div class="flex justify-between border-b py-1">
+                                <span class="text-gray-500">Tên dự án:</span>
+                                <span class="font-semibold text-brand-blue">Dự án nhà máy Thép Hybar 2 (Rural TEA)</span>
+                            </div>
+                            <div class="flex justify-between border-b py-1">
+                                <span class="text-gray-500">Thời gian xử lý:</span>
+                                <span class="font-semibold text-emerald-600">Ưu tiên xét duyệt nhanh từ 12-18 tháng</span>
+                            </div>
+                            <div class="flex justify-between py-1">
+                                <span class="text-gray-500">Hoàn vốn:</span>
+                                <span class="font-semibold text-brand-gold">Sau 5-7 năm đầu tư</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tab USA EB-2 NIW -->
+                <div id="tab-eb2niw" class="tab-content hidden grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-7 space-y-6">
+                        <div class="flex items-center gap-3">
+                            <span class="text-3xl">🇺🇸</span>
+                            <h3 class="text-2xl font-bold text-brand-blue">Định Cư Mỹ Diện EB-2 NIW (National Interest Waiver)</h3>
+                        </div>
+                        <p class="text-gray-600 leading-relaxed">
+                            Diện định cư tay nghề cao, được miễn trừ chứng nhận lao động nhờ những đóng góp vượt trội và lợi ích đóng góp trực tiếp cho sự phát triển của quốc gia Mỹ. Phù hợp cho chuyên gia, bác sĩ, kỹ sư, nhà khoa học và các nhà quản lý xuất sắc.
+                        </p>
+                        
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div class="flex items-start gap-2.5">
+                                <svg class="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
+                                <span class="text-sm font-medium text-gray-700">Không yêu cầu Thư mời làm việc (Job Offer) từ chủ lao động Mỹ</span>
+                            </div>
+                            <div class="flex items-start gap-2.5">
+                                <svg class="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
+                                <span class="text-sm font-medium text-gray-700">Không cần trải qua quy trình Chứng nhận Lao động (LC) phức tạp</span>
+                            </div>
+                            <div class="flex items-start gap-2.5">
+                                <svg class="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
+                                <span class="text-sm font-medium text-gray-700">Yêu cầu trình độ học vấn cao (Thạc sĩ, Tiến sĩ) hoặc khả năng vượt trội</span>
+                            </div>
+                            <div class="flex items-start gap-2.5">
+                                <svg class="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
+                                <span class="text-sm font-medium text-gray-700">Cơ hội lấy Thẻ xanh vĩnh viễn trực tiếp cho cả gia đình</span>
+                            </div>
+                        </div>
+
+                        <div class="pt-4 flex flex-wrap gap-4">
+                            <a href="#assessment" class="bg-brand-blue hover:bg-brand-blue/90 text-white font-bold px-6 py-3 rounded-xl text-sm transition-all shadow-md">Đánh Giá Hồ Sơ EB-2 NIW </a>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-5 bg-white p-6 rounded-2xl border border-brand-gold/10 shadow-sm space-y-4">
+                        <div class="border-b pb-3">
+                            <h4 class="font-bold text-brand-blue">Tiêu chí Thẩm Định EB-2 NIW</h4>
+                            <p class="text-xs text-brand-gold font-semibold uppercase mt-0.5">Sự Chuyên Nghiệp của Columbus</p>
+                        </div>
+                        <p class="text-sm text-gray-600 font-medium">Để đáp ứng hồ sơ EB-2 NIW xuất sắc cần thỏa mãn tối thiểu các yếu tố:</p>
+                        <ol class="text-xs text-gray-600 space-y-2.5 list-decimal list-inside">
+                            <li>Bằng cấp nâng cao hoặc Chứng minh Năng lực đặc biệt trong lĩnh vực hoạt động.</li>
+                            <li>Kế hoạch đóng góp rõ ràng và có tầm ảnh hưởng lớn đến nước Mỹ.</li>
+                            <li>Có các bằng chứng về công trình nghiên cứu, bài báo khoa học, giải thưởng lớn hoặc thành tích cao cấp.</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <!-- Tab Greece -->
+                <div id="tab-greece" class="tab-content hidden grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-7 space-y-6">
+                        <div class="flex items-center gap-3">
+                            <span class="text-3xl">🇬🇷</span>
+                            <h3 class="text-2xl font-bold text-brand-blue">Thị Thực Vàng Hy Lạp (Golden Visa)</h3>
+                        </div>
+                        <p class="text-gray-600 leading-relaxed">
+                            Nhận thẻ thường trú nhân Châu Âu vĩnh viễn cho cả gia đình 3 thế hệ bằng cách đầu tư vào bất động sản tại Hy Lạp. Đi lại tự do không cần xin visa trong khối liên minh 29 nước Schengen.
+                        </p>
+                        
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div class="flex items-start gap-2.5">
+                                <svg class="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
+                                <span class="text-sm font-medium text-gray-700">Mức đầu tư tối thiểu từ <strong>250,000 EUR</strong></span>
+                            </div>
+                            <div class="flex items-start gap-2.5">
+                                <svg class="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
+                                <span class="text-sm font-medium text-gray-700">Sở hữu vĩnh viễn bất động sản chất lượng</span>
+                            </div>
+                            <div class="flex items-start gap-2.5">
+                                <svg class="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
+                                <span class="text-sm font-medium text-gray-700">Không yêu cầu trình độ ngôn ngữ hoặc cư trú</span>
+                            </div>
+                            <div class="flex items-start gap-2.5">
+                                <svg class="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
+                                <span class="text-sm font-medium text-gray-700">Miễn visa đi lại 29 nước khối Schengen</span>
+                            </div>
+                        </div>
+
+                        <div class="pt-4 flex flex-wrap gap-4">
+                            <a href="#assessment" class="bg-brand-blue hover:bg-brand-blue/90 text-white font-bold px-6 py-3 rounded-xl text-sm transition-all shadow-md">Yêu Cầu Danh Sách BĐS Đang Bán</a>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-5 bg-white p-6 rounded-2xl border border-brand-gold/10 shadow-sm space-y-4">
+                        <div class="border-b pb-3">
+                            <h4 class="font-bold text-brand-blue">Đặc Quyền Của Dự Án Hy Lạp Tại Columbus</h4>
+                            <p class="text-xs text-brand-gold font-semibold uppercase mt-0.5">Cam Kết Vận Hành Khai Thác</p>
+                        </div>
+                        <ul class="text-sm text-gray-600 space-y-3">
+                            <li class="flex items-center gap-2">
+                                <span class="w-1.5 h-1.5 bg-brand-gold rounded-full"></span>
+                                Cam kết bao thuê lên đến 5%/năm
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <span class="w-1.5 h-1.5 bg-brand-gold rounded-full"></span>
+                                Tặng gói nội thất cao cấp trị giá 25.000 EUR
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <span class="w-1.5 h-1.5 bg-brand-gold rounded-full"></span>
+                                Miễn phí quản lý trong thời hạn hợp đồng
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Tab Canada -->
+                <div id="tab-canada" class="tab-content hidden grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-7 space-y-6">
+                        <div class="flex items-center gap-3">
+                            <span class="text-3xl">🇨🇦</span>
+                            <h3 class="text-2xl font-bold text-brand-blue">Định Cư Canada Diện Tỉnh Bang PNP (Provincial Nominee Program)</h3>
+                        </div>
+                        <p class="text-gray-600 leading-relaxed">
+                            Chương trình đề cử tỉnh bang của Canada (PNP) mở ra cơ hội định cư trực tiếp và trở thành Thường trú nhân (PR) cho các ứng viên sở hữu kỹ năng tay nghề cao, kinh nghiệm làm việc hoặc năng lực kinh doanh phù hợp với nhu cầu của từng tỉnh bang riêng biệt tại Canada.
+                        </p>
+                        
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div class="flex items-start gap-2.5">
+                                <svg class="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
+                                <span class="text-sm font-medium text-gray-700">Lộ trình PR nhanh chóng với điểm cộng tỉnh bang</span>
+                            </div>
+                            <div class="flex items-start gap-2.5">
+                                <svg class="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
+                                <span class="text-sm font-medium text-gray-700">Sát cánh cùng Luật sư và chủ doanh nghiệp bản địa</span>
+                            </div>
+                            <div class="flex items-start gap-2.5">
+                                <svg class="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
+                                <span class="text-sm font-medium text-gray-700">Môi trường sống, giáo dục &amp; y tế chất lượng hàng đầu</span>
+                            </div>
+                            <div class="flex items-start gap-2.5">
+                                <svg class="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
+                                <span class="text-sm font-medium text-gray-700">Phù hợp diện Tay nghề (Skilled Worker) &amp; Diện Doanh nhân</span>
+                            </div>
+                        </div>
+
+                        <div class="pt-4 flex flex-wrap gap-4">
+                            <a href="#assessment" class="bg-brand-blue hover:bg-brand-blue/90 text-white font-bold px-6 py-3 rounded-xl text-sm transition-all shadow-md">Tư Vấn Thẩm Định Điểm Canada PNP</a>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-5 bg-white p-6 rounded-2xl border border-brand-gold/10 shadow-sm space-y-4">
+                        <div class="border-b pb-3">
+                            <h4 class="font-bold text-brand-blue">Cập Nhật Tin Tức Di Trú Canada</h4>
+                        </div>
+                        <div class="space-y-3 text-xs text-gray-600">
+                            <div class="border-b pb-2">
+                                <p class="font-semibold text-brand-blue mb-1">Mục tiêu nhập cư Canada 2026</p>
+                                <p>Tập trung thu hút nguồn lực chất lượng cao thông qua các đề cử tỉnh bang ưu tiên.</p>
+                            </div>
+                            <div>
+                                <p class="font-semibold text-brand-blue mb-1">Xu hướng Express Entry bổ sung</p>
+                                <p>Sự tích hợp mạnh mẽ giữa hệ thống PNP và Express Entry thúc đẩy thời gian xét duyệt PR siêu tốc.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY COLUMBUS SECTION -->
+    <section id="about" class="py-20 bg-brand-goldlight border-t border-b border-brand-gold/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                
+                <!-- WHY LEFT CONTENT -->
+                <div class="space-y-6">
+                    <span class="text-sm font-bold text-brand-gold uppercase tracking-widest block">Thế Mạnh Độc Quyền</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-blue leading-tight">Vì Sao Hàng Trăm Gia Đình <br>Lựa Chọn Định Cư Columbus?</h2>
+                    <p class="text-gray-600">
+                        Sự thành công của quý khách là tôn chỉ tối thượng của chúng tôi. Tại Columbus, chúng tôi không chỉ làm hồ sơ di trú, chúng tôi cùng bạn thiết kế một tương lai toàn cầu cho thế hệ mai sau.
+                    </p>
+                    
+                    <div class="space-y-4 pt-2">
+                        <!-- Feature 1 -->
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-white rounded-xl shadow-sm flex items-center justify-center shrink-0 border border-brand-gold/20">
+                                <svg class="w-6 h-6 text-brand-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-brand-blue text-lg">Đội Ngũ Luật Sư Đầu Ngành</h4>
+                                <p class="text-sm text-gray-600 mt-1">Sự liên kết chặt chẽ với hệ thống luật sư quốc tế giàu kinh nghiệm giúp xử lý chính xác tuyệt đối ngay cả những bộ hồ sơ phức tạp nhất.</p>
+                            </div>
+                        </div>
+
+                        <!-- Feature 2 -->
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-white rounded-xl shadow-sm flex items-center justify-center shrink-0 border border-brand-gold/20">
+                                <svg class="w-6 h-6 text-brand-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-brand-blue text-lg">Xử Lý &amp; Thẩm Định Nguồn Tiền Chuyên Sâu</h4>
+                                <p class="text-sm text-gray-600 mt-1">Là chuyên gia trong phân tích nguồn tiền đầu tư hợp pháp đảm bảo việc duyệt hồ sơ di trú nhanh chóng, minh bạch và an toàn pháp lý.</p>
+                            </div>
+                        </div>
+
+                        <!-- Feature 3 -->
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-white rounded-xl shadow-sm flex items-center justify-center shrink-0 border border-brand-gold/20">
+                                <svg class="w-6 h-6 text-brand-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path></svg>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-brand-blue text-lg">Đồng Hành Cá Nhân Hóa Trọn Đời</h4>
+                                <p class="text-sm text-gray-600 mt-1">Lắng nghe để thấu hiểu từng nhu cầu cụ thể của từng gia đình để mang lại phương án di trú phù hợp và tối ưu nhất.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- WHY RIGHT BOX (LEAD CAPTURE / GIFT DOWNLOADS) -->
+                <div class="relative bg-brand-blue p-8 rounded-3xl text-white shadow-xl overflow-hidden min-h-[400px] flex flex-col justify-between border border-brand-gold/30">
+                    <div class="absolute inset-0 bg-[radial-gradient(circle_at_bottom_left,rgba(197,168,128,0.2),transparent)] pointer-events-none"></div>
+                    
+                    <div class="relative z-10 space-y-4">
+                        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-gold/20 text-brand-gold text-xs font-bold uppercase tracking-wider">
+                            <svg class="w-4 h-4 text-brand-gold animate-bounce" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                            </svg>
+                            Quà Tặng Di Trú Độc Quyền
+                        </span>
+                        <div>
+                            <h3 class="text-xl sm:text-2xl font-bold text-white leading-tight">Tải Bộ Tài Liệu Chuyên Sâu Miễn Phí</h3>
+                            <p class="text-gray-300 text-xs mt-2 leading-relaxed">
+                                Đăng ký nhận ngay các cẩm nang, thông tin cần biết để chuẩn bị hồ sơ định cư được&nbsp; biên soạn trực tiếp bởi Cố vấn cao cấp Columbus.
+                            </p>
+                        </div>
+                        
+                        <!-- Dropdown list options for Gifts -->
+                        <div class="space-y-2 pt-2">
+                            <label class="block text-[11px] font-semibold text-brand-gold uppercase tracking-wider">Lựa chọn tài liệu bạn muốn nhận:</label>
+                            <select id="giftSelector" class="w-full px-3.5 py-3 rounded-xl bg-white/10 border border-white/20 text-white focus:ring-2 focus:ring-brand-gold focus:border-transparent outline-none transition-all text-xs font-medium cursor-pointer">
+                                <option value="0" class="text-brand-dark">📘 Hướng dẫn chuẩn hóa nguồn tiền EB5 từ A-Z</option>
+                                <option value="1" class="text-brand-dark">📙 7 tiêu chí thẩm định dự án EB5</option>
+                                <option value="2" class="text-brand-dark">📗 Bài toán tài chính giữa Du học hay định cư Canada</option>
+                                <option value="3" class="text-brand-dark">📕 Thư giới thiệu EB2-NIW cần bảo đảm yếu tố nào?</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Dynamic Button redirecting to Google Form -->
+                    <div class="relative z-10 pt-6 mt-6 border-t border-white/10">
+                        <a id="giftCtaBtn" href="https://docs.google.com/forms/d/e/1FAIpQLSc_Example1/viewform" target="_blank" class="w-full bg-brand-gold hover:bg-brand-gold/90 text-brand-blue font-bold py-3.5 px-4 rounded-xl shadow-lg hover:shadow-xl transition-all flex items-center justify-center gap-2 text-sm text-center">
+                            <span>Đăng Ký Nhận Tài Liệu&nbsp;</span>
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                        </a>
+                        <p class="text-[10px] text-center text-gray-400 mt-2.5">Bảo mật thông tin khép kín theo tiêu chuẩn bảo vệ dữ liệu khách hàng.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- STEP BY STEP PROCESS -->
+    <section id="process" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-sm font-bold text-brand-gold uppercase tracking-widest block mb-2">Lộ Trình Chuẩn Hóa</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-blue">Quy Trình Xử Lý Hồ Sơ Chuyên Nghiệp</h2>
+                <p class="text-gray-500 mt-4">Columbus xây dựng quy trình bảo mật, tối giản các thủ tục giúp khách hàng luôn theo dõi sát sao tiến trình thực hiện của mình.</p>
+            </div>
+
+            <!-- Flow Step Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 relative">
+                <div class="hidden md:block absolute top-1/2 left-0 right-0 h-0.5 bg-brand-gold/20 -translate-y-12 z-0"></div>
+
+                <!-- Step 1 -->
+                <div class="relative z-10 text-center group">
+                    <div class="w-16 h-16 bg-brand-goldlight border-2 border-brand-gold text-brand-blue font-bold text-xl rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-brand-blue group-hover:text-white group-hover:scale-105 transition-all shadow-md">
+                        01
+                    </div>
+                    <h4 class="font-bold text-brand-blue text-lg">Thẩm Định Ban Đầu</h4>
+                    <p class="text-sm text-gray-500 mt-2 px-4">Đánh giá hồ sơ tài chính, nguồn tiền và nhu cầu định cư thực tế của gia đình.</p>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="relative z-10 text-center group">
+                    <div class="w-16 h-16 bg-brand-goldlight border-2 border-brand-gold text-brand-blue font-bold text-xl rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-brand-blue group-hover:text-white group-hover:scale-105 transition-all shadow-md">
+                        02
+                    </div>
+                    <h4 class="font-bold text-brand-blue text-lg">Lựa Chọn Chương Trình</h4>
+                    <p class="text-sm text-gray-500 mt-2 px-4">Tư vấn chọn dự án an toàn nhất cùng Luật sư và ký hợp đồng dịch vụ tư vấn.</p>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="relative z-10 text-center group">
+                    <div class="w-16 h-16 bg-brand-goldlight border-2 border-brand-gold text-brand-blue font-bold text-xl rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-brand-blue group-hover:text-white group-hover:scale-105 transition-all shadow-md">
+                        03
+                    </div>
+                    <h4 class="font-bold text-brand-blue text-lg">Thực Hiện Đầu Tư</h4>
+                    <p class="text-sm text-gray-500 mt-2 px-4">Tiến hành chuyển tiền đầu tư an toàn theo đúng luật di trú hiện hành.</p>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="relative z-10 text-center group">
+                    <div class="w-16 h-16 bg-brand-goldlight border-2 border-brand-gold text-brand-blue font-bold text-xl rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-brand-blue group-hover:text-white group-hover:scale-105 transition-all shadow-md">
+                        04
+                    </div>
+                    <h4 class="font-bold text-brand-blue text-lg">Nộp Đơn Di Trú</h4>
+                    <p class="text-sm text-gray-500 mt-2 px-4">Luật sư hoàn thiện hồ sơ và nộp đơn di trú nhận kết quả thẻ thường trú nhân.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ ACCORDION SECTION -->
+    <section id="faq" class="py-20 bg-brand-light">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <span class="text-sm font-bold text-brand-gold uppercase tracking-widest block mb-2">Thắc Mắc Thường Gặp</span>
+                <h2 class="text-3xl font-extrabold text-brand-blue">Giải Đáp Các Câu Hỏi Về Định Cư</h2>
+            </div>
+
+            <div class="space-y-4">
+                <!-- Item 1 -->
+                <div class="bg-white rounded-xl border border-gray-100 shadow-sm overflow-hidden">
+                    <button onclick="toggleFaq(1)" class="w-full px-6 py-4 flex justify-between items-center text-left text-brand-blue font-bold text-base hover:bg-gray-50 transition-all">
+                        <span>Làm sao để biết tôi phù hợp với chương trình di trú nào nhất?</span>
+                        <svg id="faqIcon-1" class="w-5 h-5 text-brand-gold transition-transform duration-300 rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div id="faqAns-1" class="px-6 pb-5 pt-1 text-sm text-gray-600 border-t border-gray-50">
+                        Columbus sẽ thực hiện một buổi thẩm định hồ sơ sơ bộ hoàn toàn miễn phí về: Khả năng tài chính, nền tảng học vấn và kinh nghiệm quản lý của đương đơn. Từ đó, các chuyên gia di trú của chúng tôi sẽ đề xuất lộ trình định cư tối ưu nhất giúp đảm bảo tỷ lệ thành công tối đa cho cả gia đình bạn.
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="bg-white rounded-xl border border-gray-100 shadow-sm overflow-hidden">
+                    <button onclick="toggleFaq(2)" class="w-full px-6 py-4 flex justify-between items-center text-left text-brand-blue font-bold text-base hover:bg-gray-50 transition-all">
+                        <span>Chương trình EB-5 Mỹ yêu cầu chứng minh nguồn tiền như thế nào?</span>
+                        <svg id="faqIcon-2" class="w-5 h-5 text-brand-gold transition-transform duration-300 rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div id="faqAns-2" class="px-6 pb-5 pt-1 text-sm text-gray-600 border-t border-gray-50">
+                        Đầu tư EB-5 yêu cầu dòng tiền đầu tư 800.000 USD phải có nguồn gốc rõ ràng và hợp pháp. Dòng tiền này có thể đến từ: Thu nhập tích lũy cá nhân, lợi nhuận hoạt động kinh doanh doanh nghiệp, chuyển nhượng bất động sản, thừa kế hoặc được tặng, cho từ người thân. Columbus sẽ cử chuyên viên phân tích tài chính sâu sát để hỗ trợ chuẩn bị tài liệu chứng minh nguồn tiền hoàn hảo nhất.
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="bg-white rounded-xl border border-gray-100 shadow-sm overflow-hidden">
+                    <button onclick="toggleFaq(3)" class="w-full px-6 py-4 flex justify-between items-center text-left text-brand-blue font-bold text-base hover:bg-gray-50 transition-all">
+                        <span>Quyền lợi của chương trình định cư Mỹ diện EB-2 NIW là gì?</span>
+                        <svg id="faqIcon-3" class="w-5 h-5 text-brand-gold transition-transform duration-300 rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div id="faqAns-3" class="px-6 pb-5 pt-1 text-sm text-gray-600 border-t border-gray-50">
+                        EB-2 NIW giúp ứng viên tài năng nhận ngay Thẻ xanh Mỹ trực tiếp mà không cần chủ bảo lãnh lao động và bỏ qua bước xét duyệt chứng nhận lao động (Labor Certification) tốn nhiều thời gian. Điều này giúp đẩy nhanh lộ trình định cư và đảm bảo tính tự chủ cao cho toàn bộ hồ sơ di trú của cả gia đình.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS SECTION (UPDATED WITH REAL CASE STUDIES FROM NHAPCUQUOCTE.COM) -->
+    <section class="py-20 bg-brand-blue text-white overflow-hidden relative">
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_bottom_right,rgba(197,168,128,0.1),transparent)] pointer-events-none"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-sm font-bold text-brand-gold uppercase tracking-widest block mb-2">Dấu Ấn Thành Công</span>
+                <h2 class="text-3xl font-extrabold">Hồ Sơ Thực Tế Được Thụ Lý Bởi Columbus</h2>
+                <p class="text-gray-300 mt-4">Sự minh bạch trong lộ trình giải quyết và kết quả vượt trội là bảo chứng vững chắc nhất cho uy tín của chúng tôi.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Case 1 (EB-5 America) -->
+                <div class="bg-white/5 p-6 rounded-2xl border border-white/10 hover:border-brand-gold/30 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="px-2.5 py-1 text-[10px] font-bold tracking-wider uppercase bg-brand-gold/20 text-brand-gold rounded">Mỹ EB-5</span>
+                            <span class="text-xs text-emerald-400 font-semibold flex items-center gap-1">
+                                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> Đã Hoàn Vốn 100%
+                            </span>
+                        </div>
+                        <h4 class="text-lg font-bold text-white mb-2">Gia đình Khách hàng B.N.S</h4>
+                        <p class="text-xs text-brand-gold/80 mb-3">Chủ doanh nghiệp vận tải tại TP.HCM</p>
+                        <p class="text-sm text-gray-300 italic leading-relaxed mb-6">
+                            "<strong>Điểm nghẽn:</strong> Toàn bộ dòng tiền tích lũy đến từ việc mua bán xe cũ và giao dịch tiền mặt không qua ngân hàng, rất khó chứng minh nguồn tiền hợp pháp với Sở Di trú Mỹ (USCIS). <br><br>
+                            <strong>Giải pháp:</strong> Columbus đã bóc tách hồ sơ, thực hiện kiểm toán độc lập minh bạch hóa nguồn thu cá thể và giải trình logic dòng tiền mặt thành công. Gia đình đã thuận lợi nhận Thẻ xanh vĩnh viễn (I-829 được duyệt) và nhận hoàn vốn đầu tư an toàn."
+                        </p>
+                    </div>
+                    <div class="border-t border-white/10 pt-4 flex items-center justify-between text-xs text-gray-400">
+                        <span>Hồ sơ I-829 thành công</span>
+                        <span class="text-brand-gold font-bold">Thành công nhận PR</span>
+                    </div>
+                </div>
+
+                <!-- Case 2 (Canada PNP) -->
+                <div class="bg-white/5 p-6 rounded-2xl border border-white/10 hover:border-brand-gold/30 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="px-2.5 py-1 text-[10px] font-bold tracking-wider uppercase bg-blue-500/20 text-blue-400 rounded">Canada PNP</span>
+                            <span class="text-xs text-emerald-400 font-semibold flex items-center gap-1">
+                                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> Đã Nhận COPR
+                            </span>
+                        </div>
+                        <h4 class="text-lg font-bold text-white mb-2">Gia đình Khách hàng L.M.T</h4>
+                        <p class="text-xs text-brand-gold/80 mb-3">Định cư diện tỉnh bang (Prince Edward Island)</p>
+                        <p class="text-sm text-gray-300 italic leading-relaxed mb-6">
+                            "<strong>Bối cảnh hành trình:</strong> Khởi động lộ trình từ cuối 2019, nhận Thư hỗ trợ (LOS) đầu 2022 và được cấp Work Permit cùng năm để sang vận hành doanh nghiệp. <br><br>
+                            <strong>Kết quả:</strong> Dưới sự đồng hành pháp lý sát sao của đội ngũ cố vấn, gia đình nhận đề cử tỉnh bang vào 2024. Chỉ sau 9 tháng nộp đơn thường trú nhân chính thức (05/2025), cả gia đình đã xuất sắc nhận COPR (Confirmation of Permanent Residence) thành công vào 02/2026."
+                        </p>
+                    </div>
+                    <div class="border-t border-white/10 pt-4 flex items-center justify-between text-xs text-gray-400">
+                        <span>Xử lý siêu tốc 9 tháng</span>
+                        <span class="text-brand-gold font-bold">Thành công nhận COPR</span>
+                    </div>
+                </div>
+
+                <!-- Case 3 (EB-2 NIW / EU) -->
+                <div class="bg-white/5 p-6 rounded-2xl border border-white/10 hover:border-brand-gold/30 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="px-2.5 py-1 text-[10px] font-bold tracking-wider uppercase bg-emerald-500/20 text-emerald-400 rounded">CANADA / PNP</span>
+                            <span class="text-xs text-emerald-400 font-semibold flex items-center gap-1">
+                                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> Đã Phê Duyệt
+                            </span>
+                        </div>
+                        <h4 class="text-lg font-bold text-white mb-2">Gia đình Khách hàng T.T.T</h4>
+                        <p class="text-xs text-brand-gold/80 mb-3">Xây dựng mô hình &amp; Vận hành dự án</p>
+                        <p class="text-sm text-gray-300 italic leading-relaxed mb-6">
+                            "<strong>Điểm nghẽn:</strong> Việc chuẩn bị một kế hoạch kinh doanh khả thi (Business Plan) đáp ứng các tiêu chuẩn di trú quốc tế gắt gao là rào cản lớn nhất đối với gia đình. <br><br>
+                            <strong>Giải pháp:</strong> Columbus đã cùng đối tác thiết lập mô hình doanh nghiệp tối ưu, hoàn thiện chiến lược kinh doanh thực tế và thực hiện hồ sơ khép kín theo từng giai đoạn. Lộ trình diễn ra nhất quán giúp gia đình nhanh chóng đạt được kết quả phê duyệt đúng thời hạn và an tâm ổn định tương lai."
+                        </p>
+                    </div>
+                    <div class="border-t border-white/10 pt-4 flex items-center justify-between text-xs text-gray-400">
+                        <span>Lộ trình nhất quán 100%</span>
+                        <span class="text-brand-gold font-bold">Triển khai suôn sẻ</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DIRECT ACTION ASSESSMENT & CTA -->
+    <section id="assessment" class="py-20 bg-brand-goldlight">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-3xl shadow-xl overflow-hidden border border-brand-gold/20">
+                <div class="grid grid-cols-1 lg:grid-cols-12">
+                    <!-- Form Section Left -->
+                    <div class="lg:col-span-7 p-8 sm:p-12 space-y-6">
+                        <div>
+                            <span class="text-xs font-bold text-brand-gold uppercase tracking-widest">Đăng Ký Đánh Giá Năng Lực</span>
+                            <h3 class="text-2xl font-bold text-brand-blue mt-1">Đánh Giá Hồ Sơ Định Cư Toàn Diện</h3>
+                            <p class="text-sm text-gray-500 mt-2">Dựa trên kết quả khảo sát, chuyên gia di trú Columbus sẽ phân tích ưu/nhược điểm trong bộ hồ sơ của bạn và đề xuất phương án chính xác nhất.</p>
+                        </div>
+
+                        <!-- Main Form Assessment -->
+                        <form id="assessmentForm" class="space-y-4" onsubmit="handleFormSubmit(event)">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-xs font-semibold text-gray-600 uppercase mb-1">Họ tên của bạn *</label>
+                                    <input type="text" required="" placeholder="Nguyễn Văn A" class="w-full px-4 py-2.5 rounded-lg border border-gray-300 focus:ring-2 focus:ring-brand-gold focus:border-brand-blue outline-none transition-all text-sm">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-semibold text-gray-600 uppercase mb-1">Số điện thoại *</label>
+                                    <input type="tel" required="" placeholder="09xxxxxxxx" class="w-full px-4 py-2.5 rounded-lg border border-gray-300 focus:ring-2 focus:ring-brand-gold focus:border-brand-blue outline-none transition-all text-sm">
+                                </div>
+                            </div>
+                            
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-xs font-semibold text-gray-600 uppercase mb-1">Email liên hệ</label>
+                                    <input type="email" placeholder="email@gmail.com" class="w-full px-4 py-2.5 rounded-lg border border-gray-300 focus:ring-2 focus:ring-brand-gold focus:border-brand-blue outline-none transition-all text-sm">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-semibold text-gray-600 uppercase mb-1">Nơi sinh sống hiện tại</label>
+                                    <select class="w-full px-4 py-2.5 rounded-lg border border-gray-300 focus:ring-2 focus:ring-brand-gold focus:border-brand-blue outline-none bg-white transition-all text-sm">
+                                        <option value="HCMC">TP. Hồ Chí Minh</option>
+                                        <option value="Hanoi">Hà Nội</option>
+                                        <option value="DaNang">Đà Nẵng</option>
+                                        <option value="Other">Tỉnh thành khác</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-xs font-semibold text-gray-600 uppercase mb-1">Nguồn tài chính sẵn sàng đầu tư</label>
+                                    <select class="w-full px-4 py-2.5 rounded-lg border border-gray-300 focus:ring-2 focus:ring-brand-gold focus:border-brand-blue outline-none bg-white transition-all text-sm">
+                                        <option value="range1">&lt; 5 tỷ VND</option>
+                                        <option value="range2">5 tỷ - 10 tỷ VND</option>
+                                        <option value="range3">10 tỷ - 25 tỷ VND</option>
+                                        <option value="range4">&gt; 25 tỷ VND</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-semibold text-gray-600 uppercase mb-1">Chương trình mong muốn tìm hiểu</label>
+                                    <select class="w-full px-4 py-2.5 rounded-lg border border-gray-300 focus:ring-2 focus:ring-brand-gold focus:border-brand-blue outline-none bg-white transition-all text-sm">
+                                        <option value="US">Đầu Tư Định Cư Mỹ (EB-5)</option>
+                                        <option value="US-EB2-NIW">Định cư Mỹ Diện EB-2 NIW</option>
+                                        <option value="Greece">Định Cư Hy Lạp (Golden Visa)</option>
+                                        <option value="Canada-PNP">Định Cư Canada PNP (Tỉnh bang)</option>
+                                        <option value="Other">Các Lộ Trình Di Trú Khác</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-semibold text-gray-600 uppercase mb-1">Ghi chú hoặc thắc mắc thêm (Nếu có)</label>
+                                <textarea rows="3" placeholder="Nhập câu hỏi của bạn tại đây..." class="w-full px-4 py-2.5 rounded-lg border border-gray-300 focus:ring-2 focus:ring-brand-gold focus:border-brand-blue outline-none transition-all text-sm"></textarea>
+                            </div>
+
+                            <div class="pt-2">
+                                <button type="submit" class="w-full bg-brand-blue hover:bg-brand-blue/90 text-white font-bold py-3.5 px-6 rounded-lg shadow-lg hover:shadow-xl transition-all flex items-center justify-center gap-2">
+                                    <svg class="w-5 h-5 text-brand-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                                    Gửi Hồ Sơ &amp; Nhận Đánh Giá Ngay
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <!-- Side Info Section Right -->
+                    <div class="lg:col-span-5 bg-brand-blue text-white p-8 sm:p-12 flex flex-col justify-between relative overflow-hidden">
+                        <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(197,168,128,0.15),transparent)] pointer-events-none"></div>
+                        
+                        <div class="space-y-6 relative z-10">
+                            <h4 class="text-xl font-bold text-brand-gold border-b border-white/10 pb-4">Columbus Cam Kết</h4>
+                            
+                            <div class="space-y-4 text-sm text-gray-300">
+                                <div class="flex items-start gap-3">
+                                    <svg class="w-5 h-5 text-brand-gold shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path></svg>
+                                    <p><strong>Bảo mật thông tin tuyệt đối:</strong> Mọi thông tin tài chính và cá nhân của bạn đều được bảo mật khép kín theo tiêu chuẩn quốc tế.</p>
+                                </div>
+                                <div class="flex items-start gap-3">
+                                    <svg class="w-5 h-5 text-brand-gold shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4"></path></svg>
+                                    <p><strong>Báo cáo chính trực:</strong> Đánh giá khách quan, trung thực về khả năng thành công của hồ sơ ngay từ đầu.</p>
+                                </div>
+                                <div class="flex items-start gap-3">
+                                    <svg class="w-5 h-5 text-brand-gold shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                                    <p><strong>Xử lý siêu tốc:</strong> Đội ngũ tư vấn sẽ liên hệ lại trực tiếp qua điện thoại trong tối đa 24 giờ làm việc.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="pt-8 border-t border-white/10 mt-8 text-xs text-gray-400 relative z-10">
+                            Công ty TNHH Tư Vấn Định Cư Columbus. <br>
+                            Mã số thuế: 0316549195.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BRAND FOOTER -->
+    <footer class="bg-brand-dark text-gray-400 pt-16 pb-8 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-12 mb-12">
+                <!-- Branding column -->
+                <div class="md:col-span-5 space-y-4">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-10 h-10 bg-brand-blue rounded-lg flex items-center justify-center border border-brand-gold/30">
+                            <svg class="w-6 h-6 text-brand-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <circle cx="12" cy="12" r="9" stroke-width="2"></circle>
+                                <polygon points="12,4 15,12 12,20 9,12" stroke-width="2" fill="currentColor"></polygon>
+                            </svg>
+                        </div>
+                        <div class="flex flex-col">
+                            <span class="text-xl font-bold tracking-tight text-white leading-none">COLUMBUS</span>
+                            <span class="text-[9px] tracking-[0.2em] text-brand-gold font-bold uppercase mt-0.5">Investment &amp; Consultant</span>
+                        </div>
+                    </div>
+                    <p class="text-sm text-gray-400 max-w-sm">Hơn 15 năm kiến tạo giấc mơ Định cư Việt. Columbus tự hào được hơn 95% khách hàng đánh giá là đơn vị tư vấn di trú hàng đầu trên thị trường nhờ sự tận tâm, trung thực và triết lý kinh doanh ưu tiên tuyệt đối lợi ích dài hạn cho mọi nhà đầu tư.</p>
+                </div>
+
+                <!-- Programs column -->
+                <div class="md:col-span-3 space-y-4">
+                    <h5 class="text-white font-bold text-sm tracking-widest uppercase">Chương Trình Di Trú</h5>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#programs" onclick="switchTab('usa')" class="hover:text-brand-gold transition-all">Định Cư Mỹ (EB-5)</a></li>
+                        <li><a href="#programs" onclick="switchTab('eb2niw')" class="hover:text-brand-gold transition-all">Định Cư Mỹ (EB-2 NIW)</a></li>
+                        <li><a href="#programs" onclick="switchTab('greece')" class="hover:text-brand-gold transition-all">Định Cư Hy Lạp (Golden Visa)</a></li>
+                        <li><a href="#programs" onclick="switchTab('canada')" class="hover:text-brand-gold transition-all">Định Cư Canada PNP</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact column -->
+                <div class="md:col-span-4 space-y-4">
+                    <h5 class="text-white font-bold text-sm tracking-widest uppercase">Trụ Sở Văn Phòng</h5>
+                    <div class="space-y-3 text-sm">
+                        <p class="flex items-start gap-2.5">
+                            <svg class="w-5 h-5 text-brand-gold shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                            <span>Tầng 4, Toà Nhà SIR Building, 207F Nguyễn Văn Thủ, Phường Tân Định, Quận 1, TP. Hồ Chí Minh.</span>
+                        </p>
+                        <p class="flex items-center gap-2.5">
+                            <svg class="w-5 h-5 text-brand-gold shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                            <span class="font-semibold text-white">094.727.6831</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-white/5 pt-8 text-center text-xs text-gray-500 flex flex-col sm:flex-row justify-between items-center gap-4">
+                <p>© 2026 Columbus Investment &amp; Consultant. Bảo lưu mọi quyền.</p>
+                <div class="flex space-x-4">
+                    <a href="#" class="hover:text-brand-gold">Điều khoản sử dụng</a>
+                    <span>·</span>
+                    <a href="#" class="hover:text-brand-gold">Chính sách bảo mật</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- POPUP FEEDBACK MESSAGE (No browser alert) -->
+    <div id="feedbackModal" class="hidden fixed inset-0 z-50 overflow-y-auto bg-brand-blue/70 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-md w-full p-6 text-center shadow-2xl border border-brand-gold/20 transform scale-95 transition-all">
+            <div class="w-16 h-16 bg-emerald-100 rounded-full flex items-center justify-center mx-auto mb-4 text-emerald-600">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+            </div>
+            <h4 class="text-xl font-bold text-brand-blue mb-2">Đăng Ký Thành Công!</h4>
+            <p class="text-sm text-gray-600 mb-6">
+                Cảm ơn quý khách đã gửi thông tin khảo sát. Chuyên viên tư vấn cấp cao của **Columbus** đang chuẩn bị tài liệu thẩm định hồ sơ và sẽ chủ động liên hệ lại với quý khách trong vòng 2 giờ làm việc tiếp theo.
+            </p>
+            <button onclick="closeModal()" class="w-full bg-brand-blue hover:bg-brand-blue/90 text-white font-bold py-2.5 rounded-lg transition-all text-sm shadow-md">
+                Đóng lại
+            </button>
+        </div>
+    </div>
+
+    <!-- JAVASCRIPT FOR INTERACTIVE FEATURES -->
+    <script>
+        // Tab switching logic
+        function switchTab(tabId) {
+            const contents = document.querySelectorAll('.tab-content');
+            contents.forEach(content => content.classList.add('hidden'));
+
+            const buttons = document.querySelectorAll('.tab-btn');
+            buttons.forEach(button => {
+                button.classList.remove('bg-brand-blue', 'text-white', 'border-brand-blue');
+                button.classList.add('bg-gray-100', 'text-gray-600', 'hover:bg-gray-200');
+            });
+
+            document.getElementById(`tab-${tabId}`).classList.remove('hidden');
+
+            const activeBtn = document.getElementById(`tabBtn-${tabId}`);
+            activeBtn.classList.remove('bg-gray-100', 'text-gray-600', 'hover:bg-gray-200');
+            activeBtn.classList.add('bg-brand-blue', 'text-white', 'border-brand-blue');
+        }
+
+        // Toggle FAQ Accordion logic
+        function toggleFaq(id) {
+            const answer = document.getElementById(`faqAns-${id}`);
+            const icon = document.getElementById(`faqIcon-${id}`);
+
+            if (answer.classList.contains('hidden')) {
+                answer.classList.remove('hidden');
+                icon.classList.add('rotate-180');
+            } else {
+                answer.classList.add('hidden');
+                icon.classList.remove('rotate-180');
+            }
+        }
+
+        // Mobile menu toggle logic
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu on clicking any navigation link
+        const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+        mobileNavLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Form Submit Handler
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            document.getElementById('feedbackModal').classList.remove('hidden');
+            document.getElementById('heroForm').reset();
+            document.getElementById('assessmentForm').reset();
+        }
+
+        // Close feedback modal
+        function closeModal() {
+            document.getElementById('feedbackModal').classList.add('hidden');
+        }
+
+        // Dynamic redirection logic for Google Form based on selected Gift Document
+        document.addEventListener('DOMContentLoaded', () => {
+            const giftSelector = document.getElementById('giftSelector');
+            const giftCtaBtn = document.getElementById('giftCtaBtn');
+            
+            if (giftSelector && giftCtaBtn) {
+                // List of real google form links mapped to choices
+                // (Note: Replace these placeholder strings with your actual Google Form link targets)
+                const formLinks = {
+                    "0": "https://docs.google.com/forms/d/e/1FAIpQLSc_Example1/viewform", // Hướng dẫn nguồn tiền EB5
+                    "1": "https://docs.google.com/forms/d/e/1FAIpQLSc_Example2/viewform", // 7 tiêu chí thẩm định EB5
+                    "2": "https://docs.google.com/forms/d/e/1FAIpQLSc_Example3/viewform", // Tài chính du học vs định cư Canada
+                    "3": "https://docs.google.com/forms/d/e/1FAIpQLSc_Example4/viewform"  // Thư giới thiệu EB2-NIW
+                };
+
+                // Initialize the option values dynamically to make it clean
+                Array.from(giftSelector.options).forEach((opt, idx) => {
+                    opt.value = idx.toString();
+                });
+
+                // Listening to selector change events
+                giftSelector.addEventListener('change', (e) => {
+                    const selectedIdx = e.target.value;
+                    const targetFormUrl = formLinks[selectedIdx] || formLinks["0"];
+                    giftCtaBtn.setAttribute('href', targetFormUrl);
+                });
+            }
+        });
+    </script>
+
+</body></html>
